@@ -14,12 +14,12 @@ app.use(express.json());
 app.use(cors());
 
 // 3. Connect to MongoDB
-mongoose.connect(process.env.MONGODB_URI)
+mongoose.connect(process.env.MONGO_URI)
 .then(() => {
     console.log("MongoDB connected successfully!");
 
     // Start server after MongoDB connection
-    app.listen(PORT, () => {
+    app.listen(PORT, '0.0.0.0',() => {
         console.log(`Server running on port ${PORT}`);
     });
 })
