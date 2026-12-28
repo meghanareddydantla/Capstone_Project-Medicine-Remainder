@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000";
+const API_URL = "https://capstone-project-medicine-remainder-1mqd.onrender.com";
 export const apiRequest = async (endpoint, method = "GET", data = null) => {
     const token = localStorage.getItem("token");
     const headers = {"Content-Type": "application/json"};
